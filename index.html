@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Para Rosana ❤️</title><style>
+body{margin:0;font-family:Arial;background:linear-gradient(#ff9ecf,#fff0f6);overflow:hidden;display:flex;justify-content:center;align-items:center;height:100vh}
+.c{background:#fff;padding:25px;border-radius:18px;max-width:340px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+button{padding:12px 18px;border:none;border-radius:10px;background:#ff4f8b;color:#fff;font-size:18px}
+.heart{position:fixed;top:-20px;animation:f 8s linear infinite}
+@keyframes f{to{transform:translateY(110vh)}}
+</style></head><body><div class='c'><h2>🎁 Un regalo para Rosana</h2><p id=t>Dicen que los regalos más lindos se abren con el corazón...</p><button id=b>Abrir el moño 🎀</button></div>
+<script>
+for(let i=0;i<25;i++){let h=document.createElement('div');h.className='heart';h.textContent='💖';h.style.left=Math.random()*100+'vw';h.style.animationDelay=(Math.random()*8)+'s';document.body.appendChild(h);}
+let s=0,b=document.getElementById('b'),t=document.getElementById('t');
+b.onclick=()=>{s++;
+if(s==1){t.innerHTML='📦 Ya casi... ¿Lista para descubrir la sorpresa?';b.textContent='Abrir la caja 📦';}
+else{t.innerHTML='🐵<br><div style="font-size:70px">🙈🌹💋</div><h3>¡Un monito apareció con una flor y te dio un besito!</h3><p><b>Rosana...</b><br>Cada paso que diste te trajo hasta este momento. Así como en este pequeño juego, en la vida cada decisión me hizo elegirte una y otra vez.<br><br>Espero que este regalo te saque una sonrisa, porque verte feliz es el mejor regalo para mí.<br><br><b>Te quiero muchísimo.</b><br><br>Con todo mi cariño,<br><b>Dany ❤️</b></p>';b.remove();}
+}
+</script></body></html>
